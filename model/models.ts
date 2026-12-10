@@ -196,6 +196,5 @@ export * from './travelRuleInfoParty';
 export * from './workflow';
 export * from './workflowState';
 export * from './workflowType';
-export * from './workflowWithDetailsAllOf';
 export * from './workflowWithDetails';
 export * from './workflowsList';
