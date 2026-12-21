@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This Angular client is deprecated and no longer published.** 0.129.1852 is the last release on npm; it targets Angular 15, receives no API updates, fixes or security updates, and this repository is archived. Existing npm installs keep working.
+>
+> Use the [TypeScript client](https://github.com/Cybrid-app/cybrid-api-bank-typescript) (`@cybrid/cybrid-api-bank-typescript`), or generate an Angular client from our [OpenAPI schema](https://docs.cybrid.xyz/reference) with [openapi-generator](https://openapi-generator.tech/docs/generators/typescript-angular) (`typescript-angular`).
+
 # 
 # Cybrid API documentation
 
